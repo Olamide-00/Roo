@@ -1,0 +1,15 @@
+export const Endpoint = {
+  REGISTER: "/register",
+  LOGIN: "/login",
+  ALL_USER: "/all-user",
+  SINGLE_USER: "/single-user",
+  TOKEN: "/stream/token",
+  CREATE_MEETUP: "/create_meetUp",
+  ALL_MEETUP: "/all_meetUp",
+  JOIN_MEETUP: "/join_meetUp",
+  JOINED_MEETUP: "/joined_meetUp",
+  UPDATE_USER: "update_user",
+  ADD_FAV: "/favorites/add/:favoriteUserId",
+  REMOVE_FAV: "/favorites/remove/:favoriteUserId",
+  GET_FAV: "/favorites",
+};
